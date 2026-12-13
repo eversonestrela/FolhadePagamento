@@ -110,7 +110,6 @@
         }
       }
     },
-<<<<<<< HEAD
     "/api/v1/Autenticacao/papeis": {
       "get": {
         "tags": [
@@ -123,8 +122,6 @@
         }
       }
     },
-=======
->>>>>>> 1ab04c7e7ce48eb6f487d2d9bbada75fda034aa8
     "/api/v1/Funcionarios": {
       "get": {
         "tags": [
@@ -455,7 +452,6 @@
         }
       }
     },
-<<<<<<< HEAD
     "/api/v1/Lotes": {
       "post": {
         "tags": [
@@ -898,8 +894,6 @@
         }
       }
     },
-=======
->>>>>>> 1ab04c7e7ce48eb6f487d2d9bbada75fda034aa8
     "/api/v1/Processamentos/{processamentoVersaoId}": {
       "get": {
         "tags": [
@@ -1373,7 +1367,6 @@
         },
         "additionalProperties": false
       },
-<<<<<<< HEAD
       "CriarLoteRequest": {
         "type": "object",
         "properties": {
@@ -1400,8 +1393,6 @@
         },
         "additionalProperties": false
       },
-=======
->>>>>>> 1ab04c7e7ce48eb6f487d2d9bbada75fda034aa8
       "ErroResponse": {
         "type": "object",
         "properties": {
@@ -1477,7 +1468,6 @@
         },
         "additionalProperties": false
       },
-<<<<<<< HEAD
       "ItemLoteConsulta": {
         "type": "object",
         "properties": {
@@ -1540,8 +1530,6 @@
         },
         "additionalProperties": false
       },
-=======
->>>>>>> 1ab04c7e7ce48eb6f487d2d9bbada75fda034aa8
       "LoginRequest": {
         "type": "object",
         "properties": {
@@ -1570,7 +1558,6 @@
           "tipoToken": {
             "type": "string",
             "nullable": true
-<<<<<<< HEAD
           },
           "papel": {
             "type": "string",
@@ -1719,8 +1706,6 @@
             "type": "string",
             "format": "date-time",
             "nullable": true
-=======
->>>>>>> 1ab04c7e7ce48eb6f487d2d9bbada75fda034aa8
           }
         },
         "additionalProperties": false
@@ -1915,7 +1900,6 @@
         },
         "additionalProperties": false
       },
-<<<<<<< HEAD
       "ProgressoLoteResponse": {
         "type": "object",
         "properties": {
@@ -1971,8 +1955,6 @@
         },
         "additionalProperties": false
       },
-=======
->>>>>>> 1ab04c7e7ce48eb6f487d2d9bbada75fda034aa8
       "ResultadoConsulta": {
         "type": "object",
         "properties": {
@@ -2018,7 +2000,6 @@
           }
         },
         "additionalProperties": false
-<<<<<<< HEAD
       },
       "TimeSpan": {
         "type": "object",
@@ -2099,8 +2080,6 @@
           }
         },
         "additionalProperties": false
-=======
->>>>>>> 1ab04c7e7ce48eb6f487d2d9bbada75fda034aa8
       }
     },
     "securitySchemes": {

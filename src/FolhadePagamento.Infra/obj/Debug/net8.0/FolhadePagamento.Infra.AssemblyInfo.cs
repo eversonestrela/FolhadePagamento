@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("FolhadePagamento.Infra")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+5d28ca4492a9730fc8742b2f6ee6b65bdcf5b3fe")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+935b55d2ca8275b4936b44e5457067f686d78462")]
 [assembly: System.Reflection.AssemblyProductAttribute("FolhadePagamento.Infra")]
 [assembly: System.Reflection.AssemblyTitleAttribute("FolhadePagamento.Infra")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
